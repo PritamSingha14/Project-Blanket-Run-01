@@ -24,7 +24,7 @@ const FALLBACK_MAP_STYLE = {
 };
 const getMapStyle = () =>
   mapApiKey
-    ? `https://maps.geo.${mapRegion}.amazonaws.com/v2/styles/Hybrid/descriptor?key=${mapApiKey}`
+    ? `https://maps.geo.${mapRegion}.amazonaws.com/v2/styles/Standard/descriptor?key=${mapApiKey}`
     : FALLBACK_MAP_STYLE;
 
 async function reverseGeocode(lat, lng) {
