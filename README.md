@@ -849,3 +849,10 @@ Beyond basic CRUD operations, the application addresses practical challenges suc
 The main objective is to provide a reliable and transparent coordination platform where volunteers and organizers can work together to make community resource distribution more efficient.
 
 **Blanket Run – Connecting resources, volunteers, and communities.**
+---
+
+## License
+
+This project is currently licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 Blanket Run Contributors
