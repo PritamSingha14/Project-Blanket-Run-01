@@ -15,9 +15,9 @@ The platform supports resource requests, partial fulfillment, volunteer inventor
 | Resource | Link |
 |---|---|
 | Live Application | **[https://project-blanket-run.amplify.app/]** |
-| Backend API / Health Check | [https://dkmwtkrmft76c.cloudfront.net/actuator/health](https://dkmwtkrmft76c.cloudfront.net/actuator/health) |
 | Demo Video | **[ADD YOUR DEMONSTRATION VIDEO LINK HERE]** |
-| GitHub Repository | **[ADD YOUR GITHUB REPOSITORY LINK HERE]** |
+<img width="1647" height="905" alt="Screenshot 2026-12-19 190259" src="https://github.com/user-attachments/assets/ebe4f041-564b-433d-b694-37f6eea2408b" />
+
 
 **Note:** The backend health endpoint confirms that the Spring Boot application is running and reachable through CloudFront. Other application features should be tested through the live frontend.
 
@@ -46,6 +46,8 @@ Blanket Run addresses these challenges by introducing a centralized, cloud-based
 Blanket Run provides two primary user roles:
 
 ### 1. Volunteer
+<img width="1882" height="1012" alt="Screenshot 2026-12-19 190108" src="https://github.com/user-attachments/assets/1847f856-36fa-4eec-a45a-0d971ad12c95" />
+
 
 Volunteers are individuals who can contribute resources to community requirements.
 
@@ -62,6 +64,8 @@ They can:
 - Discover nearby resources and requests through location-based functionality.
 
 ### 2. Organizer
+<img width="1905" height="1018" alt="Screenshot 2026-12-19 190147" src="https://github.com/user-attachments/assets/9cc757fd-ff64-4523-87bd-9a5c89d8b1c2" />
+
 
 Organizers represent NGOs or people coordinating community support activities.
 
